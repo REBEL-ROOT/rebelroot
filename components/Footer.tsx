@@ -12,39 +12,43 @@ type FooterItems = SingleFooterList[];
 
 const footerItems: FooterItems = [
   {
-    title: 'RebelRoot',
+    title: 'Legal & Policies',
     items: [
+      { title: 'Terms & Conditions', href: '/terms-and-conditions' },
       { title: 'Privacy Policy', href: '/privacy-policy' },
+      { title: 'MOC Office Privacy Policy', href: '/mocoffice/privacy-policy' },
+      { title: 'Refund & Cancellation', href: '/refund-policy' },
       { title: 'Cookies Policy', href: '/cookies-policy' },
-      { title: 'Omni Privacy Policy', href: '/omnibrowser/privacy-policy' },
-      { title: 'Openved Privacy Policy', href: '/vedastra/privacy-policy' },
     ],
   },
   {
-    title: 'Products',
+    title: 'Products & Pricing',
     items: [
+      { title: 'Products & Pricing', href: '/pricing' },
+      { title: 'MOC Office', href: '/mocoffice' },
       { title: 'Omni Browser', href: '/omnibrowser' },
       { title: 'MOCNovel', href: '/mocnovel' },
       { title: 'CampCart', href: '/campcart' },
       { title: 'Openved', href: '/vedastra' },
-      { title: 'MOC Office', href: '/mocoffice' },
       { title: 'RootLock', href: '/rootlock' },
+    ],
+  },
+  {
+    title: 'Company',
+    items: [
+      { title: 'About Us', href: '/about' },
+      { title: 'Contact Us', href: '/contact' },
+      { title: 'Support & Feedback', href: '/support' },
+      { title: 'Blog', href: '/blog' },
     ],
   },
   {
     title: 'Resources',
     items: [
-      { title: 'Blog', href: '/blog' },
-      { title: 'About', href: '/about' },
-      { title: 'Contact', href: '/contact' },
-    ],
-  },
-  {
-    title: 'Community',
-    items: [
+      { title: 'Omni Browser Privacy', href: '/omnibrowser/privacy-policy' },
+      { title: 'Openved Privacy', href: '/vedastra/privacy-policy' },
       { title: 'GitHub Organization', href: 'https://github.com/rebelroot' },
       { title: 'LinkedIn', href: 'https://www.linkedin.com/company/rebelroot/' },
-      { title: 'Support & Feedback', href: '/support' },
     ],
   },
 ];
@@ -60,7 +64,7 @@ export default function Footer() {
             </a>
           </NextLink>
           <FooterBrandText>
-            Independent, developer-led collective dedicated to privacy-first, zero-surveillance digital software tools.
+            REBELROOT — Garh Rd, Meerut 250104, Uttar Pradesh, India · Support: support@rebelroot.xyz
           </FooterBrandText>
         </FooterBrandSection>
 
@@ -82,7 +86,7 @@ export default function Footer() {
               </a>
             </NextLink>
           </ShareBar>
-          <Copyright>&copy; Copyright {new Date().getFullYear()} RebelRoot. All rights reserved.</Copyright>
+          <Copyright>&copy; Copyright {new Date().getFullYear()} REBELROOT. All rights reserved.</Copyright>
         </BottomBar>
       </Container>
     </FooterWrapper>

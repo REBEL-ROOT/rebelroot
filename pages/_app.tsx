@@ -19,11 +19,11 @@ import { NavItems } from 'types';
 
 const navItems: NavItems = [
   { title: 'Products', href: '/features' },
-  { title: 'Omni Docs', href: '/docs/', external: true },
+  { title: 'Pricing', href: '/pricing' },
+  { title: 'MOC Office', href: '/mocoffice' },
   { title: 'About', href: '/about' },
-  { title: 'Support & Feedback', href: '/support' },
+  { title: 'Support', href: '/support' },
   { title: 'Contact', href: '/contact' },
-  { title: 'Contribute', href: '/support', outlined: true },
 ];
 
 function MyApp({ Component, pageProps }: AppProps) {

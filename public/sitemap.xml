@@ -80,9 +80,27 @@
   </url>
   <url>
     <loc>https://www.rebelroot.xyz/privacy-policy</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.50</priority>
+    <priority>0.60</priority>
+  </url>
+  <url>
+    <loc>https://www.rebelroot.xyz/terms-and-conditions</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.60</priority>
+  </url>
+  <url>
+    <loc>https://www.rebelroot.xyz/refund-policy</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.60</priority>
+  </url>
+  <url>
+    <loc>https://www.rebelroot.xyz/mocoffice/privacy-policy</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.60</priority>
   </url>
   <url>
     <loc>https://www.rebelroot.xyz/cookies-policy</loc>

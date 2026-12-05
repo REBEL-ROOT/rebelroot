@@ -1,3 +1,4 @@
+import NextLink from 'next/link';
 import styled from 'styled-components';
 import Page from 'components/Page';
 import RichText from 'components/RichText';
@@ -6,35 +7,36 @@ export default function MocOfficePrivacyPolicyPage() {
   return (
     <Page
       title="Privacy Policy &amp; Data Safety | MOC OFFICE"
-      description="MOC OFFICE is built on a strict privacy-first, on-device-first architecture. Read our full data safety declarations and Google Play Safety disclosures."
+      description="MOC OFFICE is built on a strict privacy-first, on-device-first architecture. Read our full data safety, Google Play Billing, and ad disclosures."
     >
       <PrivacyPolicyContainer>
         <RichText>
           <MetaDataBlock>
-            <p><strong>Last Updated:</strong> August 16, 2026</p>
-            <p><strong>Publisher:</strong> RebelRoot</p>
+            <p><strong>Last Updated:</strong> December 5, 2026</p>
+            <p><strong>Publisher / Business Name:</strong> REBELROOT</p>
+            <p><strong>Address:</strong> Garh Rd, Meerut 250104, Uttar Pradesh, India</p>
             <p><strong>App Name:</strong> MOC OFFICE</p>
             <p><strong>Package Name:</strong> <code>com.rebelroot.mocoffice</code></p>
           </MetaDataBlock>
 
           <IntroParagraph>
-            This document sets forth the Privacy Policy and Data Security disclosures for MOC OFFICE. MOC OFFICE is engineered on an offline-first, privacy-by-design architecture. The application does not collect, monitor, track, store, or sell any personal data, document content, or usage telemetry.
+            This document sets forth the Privacy Policy and Data Security disclosures for MOC OFFICE. MOC OFFICE is engineered on an offline-first, privacy-by-design architecture. The application does not collect, monitor, track, store, or sell any document content, and processes all PDF and Office files locally on your device.
           </IntroParagraph>
 
           <hr />
 
           <h2>1. Privacy Policy &amp; Architectural Commitments</h2>
 
-          <h3>1.1 Zero Telemetry, Analytics, and Tracking</h3>
+          <h3>1.1 Zero Document Tracking &amp; Local-First Storage</h3>
           <ul>
             <li>
-              <strong>No Telemetry SDKs:</strong> MOC OFFICE contains no third-party tracking libraries, advertising networks, device fingerprinting code, or background telemetry services (such as Firebase Analytics, Adjust, or AppsFlyer).
+              <strong>No Behavioral Document Tracking:</strong> MOC OFFICE does not track, profile, or log the contents of the documents you read or edit.
             </li>
             <li>
-              <strong>No Remote Document Ingestion:</strong> Your documents (PDF, Word, Excel, PowerPoint) are processed, rendered, edited, and saved entirely on your local device. RebelRoot operates no remote backend servers or databases that store your document files.
+              <strong>No Remote Document Ingestion:</strong> Your documents (PDF, Word, Excel, PowerPoint) are processed, rendered, edited, and saved entirely on your local device. REBELROOT operates no remote backend servers or databases that store your document files.
             </li>
             <li>
-              <strong>Local-First Storage:</strong> Recent file indices, favorite markers, bookmarks, reading themes, and user preferences reside exclusively within Android internal app storage on your physical device.
+              <strong>Local-First Storage:</strong> Recent file indices, favorite markers, bookmarks, reading themes, and user preferences (including local Pro entitlement cache) reside exclusively within Android internal app storage on your physical device.
             </li>
           </ul>
 
@@ -117,12 +119,31 @@ export default function MocOfficePrivacyPolicyPage() {
 
           <h3>1.5 Data Retention and Deletion</h3>
           <p>
-            Because RebelRoot does not store or process your documents on remote servers:
+            Because REBELROOT does not store or process your documents on remote servers:
           </p>
           <ul>
             <li>You retain complete, unrestricted ownership and custody of all files.</li>
             <li>Deleting a file within the application permanently removes the physical file from your device storage.</li>
             <li>Uninstalling MOC OFFICE removes all associated application settings, cache, and local preferences immediately.</li>
+          </ul>
+
+          <h3>1.6 In-App Purchases (Google Play Billing) &amp; Advertising Disclosures</h3>
+          <ul>
+            <li>
+              <strong>Google Play Billing:</strong> Optional paid upgrades (<code>mocoffice_pro_monthly</code>, <code>mocoffice_pro_yearly</code>, and <code>mocoffice_pro_lifetime</code>) are processed exclusively by Google Play Billing. REBELROOT never collects, receives, or stores your payment card numbers, UPI details, bank credentials, or billing address. The app only queries Google Play Billing locally on your device to verify purchase tokens and active subscription/license entitlements.
+            </li>
+            <li>
+              <strong>Free-Tier Advertising (Google AdMob):</strong> The free version of MOC OFFICE displays banner ads, interstitial ads, and an optional rewarded video ad (which grants 1 hour of temporary ad-free usage). Google AdMob may process standard device advertising identifiers or coarse diagnostic signals in accordance with Google&apos;s Privacy Policy and your Android ad-privacy settings. No document contents or file metadata are ever shared with ad networks.
+            </li>
+            <li>
+              <strong>Permanent Ad Removal:</strong> Upgrading to any MocOffice Pro plan permanently disables all banner, interstitial, and rewarded video ad placements across the application.
+            </li>
+            <li>
+              <strong>Related Policies:</strong> Please also review our{' '}
+              <NextLink href="/terms-and-conditions" passHref><a>Terms &amp; Conditions</a></NextLink>{' '}
+              and{' '}
+              <NextLink href="/refund-policy" passHref><a>Refund &amp; Cancellation Policy</a></NextLink>.
+            </li>
           </ul>
 
           <hr />
@@ -147,11 +168,12 @@ export default function MocOfficePrivacyPolicyPage() {
 
           <h2>3. Contact Information</h2>
           <p>
-            For questions, security audits, or inquiries regarding this Privacy Policy and Data Safety declaration, please contact:
+            For questions, billing/refund inquiries, security audits, or data safety inquiries regarding this Privacy Policy, please contact:
           </p>
           <ul>
-            <li><strong>Organization:</strong> RebelRoot</li>
-            <li><strong>Website:</strong> <a href="https://rebelroot.xyz" target="_blank" rel="noopener noreferrer">https://rebelroot.xyz</a></li>
+            <li><strong>Business Name:</strong> REBELROOT</li>
+            <li><strong>Address:</strong> Garh Rd, Meerut 250104, Uttar Pradesh, India</li>
+            <li><strong>Website:</strong> <a href="https://www.rebelroot.xyz" target="_blank" rel="noopener noreferrer">https://www.rebelroot.xyz</a></li>
             <li><strong>Email:</strong> <a href="mailto:support@rebelroot.xyz">support@rebelroot.xyz</a></li>
             <li><strong>Repository:</strong> <a href="https://github.com/rebelroot" target="_blank" rel="noopener noreferrer">https://github.com/rebelroot</a></li>
           </ul>

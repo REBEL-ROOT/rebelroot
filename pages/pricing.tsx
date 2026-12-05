@@ -5,7 +5,10 @@ import PricingTablesSection from 'views/PricingPage/PricingTablesSection';
 
 export default function PricingPage() {
   return (
-    <Page title="Support RebelRoot | Open-Source Collective" description="RebelRoot products are 100% free and open source. Learn how you can support our independent development, infrastructure costs, and privacy research.">
+    <Page
+      title="Products & Pricing | MOC Office & REBELROOT"
+      description="Transparent pricing for MOC Office Google Play in-app purchases (Monthly, Annual, and Lifetime MocOffice Pro plans), features unlocked, and REBELROOT product offerings."
+    >
       <Wrapper>
         <PricingTablesSection />
         <FaqSection />

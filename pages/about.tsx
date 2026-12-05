@@ -1,18 +1,19 @@
 import Head from 'next/head';
+import NextLink from 'next/link';
 import styled from 'styled-components';
-import Page from 'components/Page';
-import Container from 'components/Container';
-import SectionTitle from 'components/SectionTitle';
 import Button from 'components/Button';
+import Container from 'components/Container';
 import OverTitle from 'components/OverTitle';
+import Page from 'components/Page';
+import SectionTitle from 'components/SectionTitle';
 import { media } from 'utils/media';
 
 export default function AboutPage() {
   return (
     <Page
-      title="About RebelRoot (Rebel Root) | Privacy-First Digital Collective"
-      description="RebelRoot is an independent, developer-led collective building privacy-first digital tools like Omni Browser, MOCNovel, and RootLock."
-      keywords="About RebelRoot, About Rebel Root, RebelRoot team, RebelRoot founder, Rebel Root collective, privacy software, RebelRoot mission, rebelroot.xyz, Paras Agarwal RebelRoot"
+      title="About REBELROOT (Rebel Root) | Privacy-First Software & Products"
+      description="REBELROOT is an independent software business and developer-led collective building privacy-first applications including MOC Office, Omni Browser, MOCNovel, CampCart, Openved, and RootLock."
+      keywords="About RebelRoot, About Rebel Root, REBELROOT business, RebelRoot products, MOC Office, Omni Browser, MOCNovel, RootLock, privacy software, rebelroot.xyz, Paras Agarwal RebelRoot"
     >
       <Head>
         <link rel="canonical" href="https://www.rebelroot.xyz/about" />
@@ -26,12 +27,21 @@ export default function AboutPage() {
                 {
                   "@type": "Organization",
                   "@id": "https://www.rebelroot.xyz/#organization",
-                  "name": "RebelRoot",
-                  "alternateName": ["Rebel Root", "RebelRoot Collective", "REBELROOT"],
+                  "name": "REBELROOT",
+                  "alternateName": ["RebelRoot", "Rebel Root", "RebelRoot Collective"],
                   "url": "https://www.rebelroot.xyz",
                   "logo": "https://www.rebelroot.xyz/rebelroot-logo.png",
                   "foundingDate": "2023",
-                  "description": "An independent developer-led collective building secure, privacy-first digital tools.",
+                  "email": "support@rebelroot.xyz",
+                  "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "Garh Rd",
+                    "addressLocality": "Meerut",
+                    "postalCode": "250104",
+                    "addressRegion": "UP",
+                    "addressCountry": "IN"
+                  },
+                  "description": "An independent software business and developer-led collective building secure, privacy-first digital tools including MOC Office, Omni Browser, MOCNovel, CampCart, Openved, and RootLock.",
                   "sameAs": [
                     "https://github.com/REBEL-ROOT",
                     "https://github.com/rebelroot",
@@ -76,9 +86,8 @@ export default function AboutPage() {
             <CustomOverTitle>Our Mindset &amp; Philosophy</CustomOverTitle>
             <CustomSectionTitle>Empowering Digital Sovereignty</CustomSectionTitle>
             <ContentText>
-              RebelRoot is an independent, developer-led collective born out of a simple conviction: <strong>your data belongs to you</strong>. 
-              In an era of unchecked tracking, intrusive advertising, and centralized corporate data storage, we stand for digital sovereignty. 
-              We build tools that respect your privacy, work offline-first, and run entirely under your own control.
+              <strong>REBELROOT</strong> is an independent software business and developer-led collective born out of a simple conviction: <strong>your data belongs to you</strong>.
+              Based in Meerut, India, we build privacy-first, offline-capable tools—led by our flagship Google Play productivity suite <strong>MOC Office</strong> alongside Omni Browser, MOCNovel, CampCart, Openved, and RootLock.
             </ContentText>
 
             <PhilosophyGrid>
@@ -86,26 +95,41 @@ export default function AboutPage() {
                 <CardIcon>🔒</CardIcon>
                 <CardTitle>Local-First By Design</CardTitle>
                 <p>
-                  We build apps that store data directly on your physical device. We host no massive databases, no cloud accounts, and no logging systems for your activity.
+                  We build apps that process and store documents directly on your physical device. We host no massive databases or remote document storage for your private files.
                 </p>
               </PhilosophyCard>
 
               <PhilosophyCard>
-                <CardIcon>🚫</CardIcon>
-                <CardTitle>Zero Telemetry &amp; Trackers</CardTitle>
+                <CardIcon>📄</CardIcon>
+                <CardTitle>MOC Office &amp; Product Suite</CardTitle>
                 <p>
-                  We completely strip out all diagnostic telemetry, usage tracking, analytics, and crash-reporting SDKs. Our applications never report back.
+                  <strong>MOC Office</strong> delivers 12+ offline PDF &amp; Office tools on Android with optional{' '}
+                  <NextLink href="/pricing" passHref><a>MocOffice Pro</a></NextLink> upgrades on Google Play, alongside Omni Browser, MOCNovel, CampCart, Openved, and RootLock.
                 </p>
               </PhilosophyCard>
 
               <PhilosophyCard>
-                <CardIcon>📂</CardIcon>
-                <CardTitle>Auditable &amp; Open Software</CardTitle>
+                <CardIcon>🏢</CardIcon>
+                <CardTitle>Official Business Details</CardTitle>
                 <p>
-                  Our client projects are open-source and transparent. Anyone can inspect network behavior, audit compile scripts, or host their own services.
+                  <strong>Business Name:</strong> REBELROOT<br />
+                  <strong>Address:</strong> Garh Rd, Meerut 250104, UP, India<br />
+                  <strong>Support:</strong> <a href="mailto:support@rebelroot.xyz">support@rebelroot.xyz</a>
                 </p>
               </PhilosophyCard>
             </PhilosophyGrid>
+
+            <ProductSummaryStrip>
+              <h3>Our Products</h3>
+              <ul>
+                <li><NextLink href="/mocoffice" passHref><a>MOC Office</a></NextLink> — Offline Android PDF &amp; Office Suite on Google Play (Free + MocOffice Pro IAP)</li>
+                <li><NextLink href="/omnibrowser" passHref><a>Omni Browser</a></NextLink> — Privacy-focused, high-speed browser for Android &amp; Desktop</li>
+                <li><NextLink href="/mocnovel" passHref><a>MOCNovel</a></NextLink> — Ad-free reading &amp; publishing ecosystem (Beta)</li>
+                <li><NextLink href="/campcart" passHref><a>CampCart</a></NextLink> — Verified student campus exchange marketplace</li>
+                <li><NextLink href="/vedastra" passHref><a>Openved (Ved Astra)</a></NextLink> — AI-assisted Vedic astrology and Kundli tools</li>
+                <li><NextLink href="/rootlock" passHref><a>RootLock</a></NextLink> — Hardware-hardened per-app privacy locker for Android</li>
+              </ul>
+            </ProductSummaryStrip>
           </Container>
         </Section>
 
@@ -122,7 +146,7 @@ export default function AboutPage() {
                 <FounderBio>
                   Paras Agarwal founded RebelRoot to establish an ecosystem of digital tools that prioritize the user above all else. 
                   As an open-source advocate and developer, he believes that software should serve its users honestly, transparently, and securely without hiding backdoors or profit-driven analytics trackers. 
-                  He coordinates the development of flagship products like Omni Browser and MOCNovel, pushing for a future built on sovereign code.
+                  He coordinates the development of REBELROOT&apos;s product ecosystem, including MOC Office on Google Play, Omni Browser, MOCNovel, and RootLock, pushing for software built on digital sovereignty.
                 </FounderBio>
                 <ButtonGroup>
                   <Button href="https://github.com/ParasxAgarwal" target="_blank" rel="noopener noreferrer">
@@ -291,4 +315,34 @@ const CustomOverTitle = styled(OverTitle)`
 const CustomSectionTitle = styled(SectionTitle)`
   text-align: left;
   margin-bottom: 3rem;
+`;
+
+const ProductSummaryStrip = styled.div`
+  margin-top: 4.5rem;
+  background: rgb(var(--secondBackground));
+  border: 1px solid rgba(var(--text), 0.08);
+  border-radius: 1rem;
+  padding: 3rem;
+
+  h3 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+  }
+
+  ul {
+    list-style: disc;
+    padding-left: 2.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    font-size: 1.55rem;
+    line-height: 1.6;
+  }
+
+  a {
+    color: rgb(var(--primary));
+    font-weight: 700;
+    text-decoration: underline;
+  }
 `;

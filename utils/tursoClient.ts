@@ -82,6 +82,25 @@ export async function initTursoSchema(): Promise<{ success: boolean; error?: str
       );
     `);
 
+    // 4. Internship & Credential Verification Certificates Table
+    await client.execute(`
+      CREATE TABLE IF NOT EXISTS certificates (
+        id TEXT PRIMARY KEY,
+        cert_code TEXT UNIQUE NOT NULL,
+        recipient_name TEXT NOT NULL,
+        recipient_email TEXT,
+        type TEXT DEFAULT 'INTERNSHIP',
+        role TEXT NOT NULL,
+        department TEXT,
+        start_date TEXT,
+        end_date TEXT,
+        issued_at TEXT NOT NULL,
+        status TEXT DEFAULT 'VALID',
+        notes TEXT,
+        created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+      );
+    `);
+
     return { success: true };
   } catch (err: any) {
     console.error('Turso Schema Migration Error:', err);

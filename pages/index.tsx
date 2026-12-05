@@ -28,7 +28,7 @@ const homepageFaqs = [
   },
   {
     question: "Are RebelRoot software applications free?",
-    answer: "Yes, all RebelRoot applications, software tools, and platforms are 100% free to use and privacy-preserving without intrusive ads or tracking."
+    answer: "All REBELROOT software applications can be downloaded and used for free. MOC Office also offers optional MocOffice Pro in-app purchases (Monthly, Annual, and Lifetime plans) on Google Play for an ad-free experience and Pro features."
   },
   {
     question: "How does RebelRoot guarantee user privacy?",

@@ -1,26 +1,26 @@
 import Head from 'next/head';
+import NextLink from 'next/link';
 import styled from 'styled-components';
 import Button from 'components/Button';
 import Container from 'components/Container';
+import FaqSection from 'components/FaqSection';
 import OverTitle from 'components/OverTitle';
 import Page from 'components/Page';
 import SectionTitle from 'components/SectionTitle';
 import { media } from 'utils/media';
 
-import FaqSection from 'components/FaqSection';
-
 const mocofficeFaqs = [
   {
-    question: "What is MOC Office (MOCOffice) by RebelRoot?",
-    answer: "MOC Office (also known as MOCOffice or Rebel Root MOC Office) is a modern, privacy-first offline PDF reader and editor for Android developed by RebelRoot. It provides 12 built-in PDF tools — including merge, split, compress, watermark, and OCR — all processing 100% locally on your device without any trackers."
+    question: "What is MOC Office (MOCOffice) by REBELROOT?",
+    answer: "MOC Office (also known as MOCOffice or RebelRoot MOC Office) is a privacy-first offline PDF reader and Office document suite for Android developed by REBELROOT. It provides 12+ built-in PDF tools — including merge, split, compress, watermark, and OCR — all processing 100% locally on your device."
   },
   {
     question: "Does MOC Office require internet to process PDF files?",
-    answer: "No. MOC Office is 100% offline. All PDF operations including merge, split, compress, and OCR run entirely on your Android device without any internet connection or cloud processing."
+    answer: "No. Core PDF operations including merge, split, compress, lock/unlock, and local OCR run entirely on your Android device without uploading documents to remote servers."
   },
   {
-    question: "Is MOC Office free and open source?",
-    answer: "Yes, MOC Office is completely free, ad-free, and open source. It uses PDF.js and Jetpack Compose built to Material Design 3 standards — without any third-party trackers or analytics."
+    question: "Is MOC Office free or does it offer in-app purchases?",
+    answer: "MOC Office is free to download and use on Google Play with ad support (including an optional rewarded video for 1 hour ad-free). Optional MocOffice Pro in-app purchases ($2.99/month with 3-day trial, $19.99/year with 7-day trial, or $39.99 one-time lifetime license in USD reference pricing) permanently remove all ads and activate Pro entitlement."
   }
 ];
 
@@ -45,11 +45,32 @@ export default function MocOfficePage() {
               alternateName: ['MOCOffice', 'Rebel Root MOC Office', 'RebelRoot MOCOffice', 'MOC OFFICE', 'mocoffice', 'moc office'],
               operatingSystem: 'Android',
               applicationCategory: 'UtilitiesApplication',
-              offers: {
-                '@type': 'Offer',
-                price: '0.00',
-                priceCurrency: 'USD',
-              },
+              offers: [
+                {
+                  '@type': 'Offer',
+                  name: 'MOC Office Free',
+                  price: '0.00',
+                  priceCurrency: 'USD',
+                },
+                {
+                  '@type': 'Offer',
+                  name: 'MocOffice Pro — Monthly Plan',
+                  price: '2.99',
+                  priceCurrency: 'USD',
+                },
+                {
+                  '@type': 'Offer',
+                  name: 'MocOffice Pro — Annual Plan',
+                  price: '19.99',
+                  priceCurrency: 'USD',
+                },
+                {
+                  '@type': 'Offer',
+                  name: 'MocOffice Pro — Lifetime License',
+                  price: '39.99',
+                  priceCurrency: 'USD',
+                },
+              ],
               publisher: {
                 '@type': 'Organization',
                 name: 'RebelRoot',
@@ -123,7 +144,7 @@ export default function MocOfficePage() {
             </BadgeContainer>
 
             <Subtitle>
-              MOC Office is a feature-rich, completely offline PDF reader and editing suite built for Android. Powered by Mozilla&apos;s PDF.js and iText Core, it delivers 12 professional-grade document tools with zero ads, zero tracking, and zero cloud dependency — all processed entirely on your device.
+              MOC Office is a feature-rich, offline-first PDF reader and document suite built for Android by REBELROOT. Powered by Mozilla&apos;s PDF.js and iText Core, it delivers 12+ professional-grade document tools processed on your device — free to use with ads, or upgrade to MocOffice Pro via Google Play for a permanent ad-free experience.
             </Subtitle>
 
             <CTAWrapper>
@@ -211,9 +232,13 @@ export default function MocOfficePage() {
                 <CardList>
                   <li><strong>Lock / Unlock PDFs:</strong> Encrypt documents with passwords using iText + Bouncy Castle cryptographic providers.</li>
                   <li><strong>Remember Passwords:</strong> Encrypted DataStore securely saves passwords — auto-submitted on reopen.</li>
-                  <li><strong>100% Offline:</strong> All tools run entirely on-device. No cloud upload, no network requests except optional update checks.</li>
-                  <li><strong>No Telemetry:</strong> Zero trackers, zero analytics, zero ads — fully auditable.</li>
-                  <li><a href="/mocoffice/privacy-policy" style={{ color: 'rgb(var(--primary))', textDecoration: 'underline', marginTop: '0.5rem', display: 'inline-block' }}>Privacy Policy &amp; Data Safety &rarr;</a></li>
+                  <li><strong>100% On-Device Files:</strong> All PDF tools run entirely on-device with zero document uploads.</li>
+                  <li><strong>Transparent Billing &amp; Ads:</strong> Free tier uses Google AdMob; MocOffice Pro permanently removes all ads via Google Play Billing.</li>
+                  <li>
+                    <NextLink href="/mocoffice/privacy-policy" passHref>
+                      <a style={{ color: 'rgb(var(--primary))', textDecoration: 'underline', marginTop: '0.5rem', display: 'inline-block' }}>Privacy Policy &amp; Data Safety &rarr;</a>
+                    </NextLink>
+                  </li>
                 </CardList>
               </FeatureCard>
 
@@ -316,8 +341,8 @@ export default function MocOfficePage() {
                 <p>Merge, split, compress, rotate, reorder, watermark, lock, unlock, convert — all in one app, no internet required.</p>
               </HighlightItem>
               <HighlightItem>
-                <h4>🚫 Zero Tracking</h4>
-                <p>No analytics, no crash reporters, no ads. GPL-3.0 open-source so every line is auditable by anyone.</p>
+                <h4>🚫 Zero Document Tracking</h4>
+                <p>No document telemetry or remote file uploads. Upgrade to MocOffice Pro anytime for a 100% ad-free workspace.</p>
               </HighlightItem>
               <HighlightItem>
                 <h4>📱 Android 7+ Support</h4>
@@ -331,12 +356,47 @@ export default function MocOfficePage() {
           </Container>
         </HighlightsSection>
 
+        {/* Plans & In-App Purchases */}
+        <PricingSection>
+          <Container>
+            <SectionTitle>Plans &amp; Google Play In-App Purchases</SectionTitle>
+            <PricingSub>
+              Download MOC Office free on Google Play (ad-supported, or watch a short rewarded video for 1 hour ad-free), or upgrade to <strong>MocOffice Pro</strong> for a permanent ad-free experience. Localized prices are shown in Google Play at checkout.
+            </PricingSub>
+            <PlanCardsGrid>
+              <PlanMiniCard>
+                <h4>Monthly Plan</h4>
+                <PriceTag>$2.99 <span>/ month</span></PriceTag>
+                <p>3-day free trial · Auto-renewing Google Play subscription (<code>mocoffice_pro_monthly</code>)</p>
+              </PlanMiniCard>
+              <PlanMiniCard featured>
+                <BestTag>BEST VALUE • SAVE 45%</BestTag>
+                <h4>Annual Plan</h4>
+                <PriceTag>$19.99 <span>/ year</span></PriceTag>
+                <p>7-day free trial · $1.66/mo equiv. · Auto-renewing subscription (<code>mocoffice_pro_yearly</code>)</p>
+              </PlanMiniCard>
+              <PlanMiniCard>
+                <BestTag accent>PAY ONCE FOREVER</BestTag>
+                <h4>Lifetime License</h4>
+                <PriceTag>$39.99 <span>one-time</span></PriceTag>
+                <p>No trial · Non-consumable Google Play purchase (<code>mocoffice_pro_lifetime</code>)</p>
+              </PlanMiniCard>
+            </PlanCardsGrid>
+            <PolicyLinksRow>
+              <NextLink href="/pricing" passHref><a>Full Products &amp; Pricing Breakdown &rarr;</a></NextLink>
+              <NextLink href="/terms-and-conditions" passHref><a>Terms &amp; Conditions &rarr;</a></NextLink>
+              <NextLink href="/refund-policy" passHref><a>Refund &amp; Cancellation Policy &rarr;</a></NextLink>
+              <NextLink href="/mocoffice/privacy-policy" passHref><a>Privacy Policy &rarr;</a></NextLink>
+            </PolicyLinksRow>
+          </Container>
+        </PricingSection>
+
         {/* Bottom CTA */}
         <BottomCTASection>
           <Container>
             <CTAInner>
-              <h3>Get MOC Office Free</h3>
-              <p>Open-source, offline-first, and built for people who care about their documents and their privacy.</p>
+              <h3>Get MOC Office on Google Play</h3>
+              <p>Offline-first PDF and Office tools built for people who care about their documents and privacy. Free to start, with optional MocOffice Pro upgrades.</p>
               <CTAWrapper>
                 <Button href="https://play.google.com/store/apps/details?id=com.rebelroot.mocoffice&hl=en&pli=1" target="_blank" rel="noopener noreferrer">
                   Get on Google Play <span>&rarr;</span>
@@ -344,9 +404,11 @@ export default function MocOfficePage() {
                 <Button href="https://github.com/rebelroot/MocOffice/releases" target="_blank" rel="noopener noreferrer" transparent>
                   Download APK <span>&rarr;</span>
                 </Button>
-                <Button href="https://github.com/rebelroot/MocOffice" target="_blank" rel="noopener noreferrer" transparent>
-                  Explore Source Code <span>&rarr;</span>
-                </Button>
+                <NextLink href="/pricing" passHref>
+                  <Button transparent>
+                    View Pricing &amp; Plans <span>&rarr;</span>
+                  </Button>
+                </NextLink>
               </CTAWrapper>
             </CTAInner>
           </Container>
@@ -641,6 +703,95 @@ const HighlightItem = styled.div`
     font-size: 1.4rem;
     line-height: 1.6;
     opacity: 0.7;
+  }
+`;
+
+/* Plans & Pricing */
+const PricingSection = styled.section`
+  background: rgb(var(--secondBackground));
+`;
+
+const PricingSub = styled.p`
+  font-size: 1.7rem;
+  line-height: 1.6;
+  opacity: 0.85;
+  text-align: center;
+  max-width: 78rem;
+  margin: 2rem auto 4rem auto;
+`;
+
+const PlanCardsGrid = styled.div`
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+
+  ${media('<=tablet')} {
+    grid-template-columns: 1fr;
+  }
+`;
+
+const PlanMiniCard = styled.div<{ featured?: boolean }>`
+  background: rgb(var(--background));
+  border: ${(p) => (p.featured ? '2px solid rgb(var(--primary))' : '1px solid rgba(var(--text), 0.08)')};
+  border-radius: 1.2rem;
+  padding: 2.8rem;
+  text-align: center;
+
+  h4 {
+    font-size: 2.1rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+  }
+
+  p {
+    font-size: 1.4rem;
+    line-height: 1.5;
+    opacity: 0.78;
+  }
+
+  code {
+    font-size: 1.25rem;
+    background: rgba(var(--text), 0.08);
+    padding: 0.15rem 0.4rem;
+    border-radius: 0.3rem;
+  }
+`;
+
+const BestTag = styled.span<{ accent?: boolean }>`
+  display: inline-block;
+  font-size: 1.15rem;
+  font-weight: 800;
+  padding: 0.35rem 1rem;
+  border-radius: 2rem;
+  margin-bottom: 1rem;
+  background: ${(p) => (p.accent ? 'rgba(76, 175, 80, 0.15)' : 'rgb(var(--primary))')};
+  color: ${(p) => (p.accent ? '#4CAF50' : '#ffffff')};
+`;
+
+const PriceTag = styled.div`
+  font-size: 3.2rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+
+  span {
+    font-size: 1.5rem;
+    font-weight: 500;
+    opacity: 0.75;
+  }
+`;
+
+const PolicyLinksRow = styled.div`
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2.4rem;
+  margin-top: 3.5rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+
+  a {
+    color: rgb(var(--primary));
+    text-decoration: underline;
   }
 `;
 
