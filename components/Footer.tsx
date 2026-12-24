@@ -22,9 +22,9 @@ const footerItems: FooterItems = [
     ],
   },
   {
-    title: 'Products & Pricing',
+    title: 'Products',
     items: [
-      { title: 'Products & Pricing', href: '/pricing' },
+      // { title: 'Products & Pricing', href: '/pricing' },
       { title: 'MOC Office', href: '/mocoffice' },
       { title: 'Omni Browser', href: '/omnibrowser' },
       { title: 'MOCNovel', href: '/mocnovel' },

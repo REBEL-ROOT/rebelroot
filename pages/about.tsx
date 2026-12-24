@@ -104,7 +104,7 @@ export default function AboutPage() {
                 <CardTitle>MOC Office &amp; Product Suite</CardTitle>
                 <p>
                   <strong>MOC Office</strong> delivers 12+ offline PDF &amp; Office tools on Android with optional{' '}
-                  <NextLink href="/pricing" passHref><a>MocOffice Pro</a></NextLink> upgrades on Google Play, alongside Omni Browser, MOCNovel, CampCart, Openved, and RootLock.
+                  MocOffice Pro upgrades on Google Play, alongside Omni Browser, MOCNovel, CampCart, Openved, and RootLock.
                 </p>
               </PhilosophyCard>
 

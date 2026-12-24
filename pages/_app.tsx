@@ -19,7 +19,7 @@ import { NavItems } from 'types';
 
 const navItems: NavItems = [
   { title: 'Products', href: '/features' },
-  { title: 'Pricing', href: '/pricing' },
+  // { title: 'Pricing', href: '/pricing' },
   { title: 'MOC Office', href: '/mocoffice' },
   { title: 'About', href: '/about' },
   { title: 'Support', href: '/support' },

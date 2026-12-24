@@ -24,11 +24,11 @@ export default function InformationSection() {
       <PolicyLinks>
         <h4>Billing &amp; Legal Policies</h4>
         <ul>
-          <li>
+          {/* <li>
             <NextLink href="/pricing" passHref>
               <a>Products &amp; Pricing (MOC Office IAP)</a>
             </NextLink>
-          </li>
+          </li> */}
           <li>
             <NextLink href="/terms-and-conditions" passHref>
               <a>Terms &amp; Conditions</a>

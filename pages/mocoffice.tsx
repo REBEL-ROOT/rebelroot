@@ -356,7 +356,7 @@ export default function MocOfficePage() {
           </Container>
         </HighlightsSection>
 
-        {/* Plans & In-App Purchases */}
+        {/* Plans & In-App Purchases (temporarily hidden)
         <PricingSection>
           <Container>
             <SectionTitle>Plans &amp; Google Play In-App Purchases</SectionTitle>
@@ -383,13 +383,13 @@ export default function MocOfficePage() {
               </PlanMiniCard>
             </PlanCardsGrid>
             <PolicyLinksRow>
-              <NextLink href="/pricing" passHref><a>Full Products &amp; Pricing Breakdown &rarr;</a></NextLink>
               <NextLink href="/terms-and-conditions" passHref><a>Terms &amp; Conditions &rarr;</a></NextLink>
               <NextLink href="/refund-policy" passHref><a>Refund &amp; Cancellation Policy &rarr;</a></NextLink>
               <NextLink href="/mocoffice/privacy-policy" passHref><a>Privacy Policy &rarr;</a></NextLink>
             </PolicyLinksRow>
           </Container>
         </PricingSection>
+        */}
 
         {/* Bottom CTA */}
         <BottomCTASection>
@@ -404,11 +404,11 @@ export default function MocOfficePage() {
                 <Button href="https://github.com/rebelroot/MocOffice/releases" target="_blank" rel="noopener noreferrer" transparent>
                   Download APK <span>&rarr;</span>
                 </Button>
-                <NextLink href="/pricing" passHref>
+                {/* <NextLink href="/pricing" passHref>
                   <Button transparent>
                     View Pricing &amp; Plans <span>&rarr;</span>
                   </Button>
-                </NextLink>
+                </NextLink> */}
               </CTAWrapper>
             </CTAInner>
           </Container>

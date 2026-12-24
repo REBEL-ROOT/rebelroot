@@ -1,24 +1,18 @@
-import styled from 'styled-components';
-import Page from 'components/Page';
-import FaqSection from 'views/PricingPage/FaqSection';
-import PricingTablesSection from 'views/PricingPage/PricingTablesSection';
+import Head from 'next/head';
+import { useRouter } from 'next/router';
+import { useEffect } from 'react';
 
+// Temporarily hidden — original components remain in views/PricingPage/.
 export default function PricingPage() {
+  const router = useRouter();
+
+  useEffect(() => {
+    router.replace('/');
+  }, [router]);
+
   return (
-    <Page
-      title="Products & Pricing | MOC Office & REBELROOT"
-      description="Transparent pricing for MOC Office Google Play in-app purchases (Monthly, Annual, and Lifetime MocOffice Pro plans), features unlocked, and REBELROOT product offerings."
-    >
-      <Wrapper>
-        <PricingTablesSection />
-        <FaqSection />
-      </Wrapper>
-    </Page>
+    <Head>
+      <meta name="robots" content="noindex, nofollow" />
+    </Head>
   );
 }
-
-const Wrapper = styled.div`
-  & > :last-child {
-    margin-bottom: 15rem;
-  }
-`;

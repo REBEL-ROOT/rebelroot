@@ -25,11 +25,11 @@ export default function Hero() {
               Explore Products <span>&rarr;</span>
             </Button>
           </NextLink>
-          <NextLink href="/pricing" passHref>
+          {/* <NextLink href="/pricing" passHref>
             <Button transparent>
               Support Our Work <span>&rarr;</span>
             </Button>
-          </NextLink>
+          </NextLink> */}
         </CustomButtonGroup>
       </Contents>
       <ImageContainer>
